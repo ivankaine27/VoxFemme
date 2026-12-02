@@ -1,8 +1,17 @@
 # VoxFemme
 
+<p align="center">
+  <img src="assets/hero.gif" width="640" alt="VoxFemme's main window in light and dark mode">
+</p>
+
 **Real-time voice conversion for Mac, entirely on your device.**
 
 VoxFemme turns your speaking voice into a natural feminine voice and offers it to calls, streams and games as a microphone, with no internet connection needed.
+
+<p align="center">
+  <img src="assets/01-light.png" width="49%" alt="Main window, light mode">
+  <img src="assets/02-dark.png" width="49%" alt="Main window, dark mode">
+</p>
 
 **Platform:** macOS (Apple silicon) · **Status:** in development
 
